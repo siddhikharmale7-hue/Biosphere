@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0B1220;
+  --bg-card: #14243C;
+  --bg-border: #1E3352;
+  --text-primary: #F2F6FC;
+  --text-secondary: #91A2B9;
+  --accent-blue: #3987FF;
+  --accent-cyan: #38D9E6;
+  --accent-violet: #9875FF;
+  --accent-mint: #53D6A0;
+  --accent-gold: #F4C66A;
+}
+
+.light {
+  --bg-primary: #F8FAFC;
+  --bg-card: #FFFFFF;
+  --bg-border: #E2E8F0;
+  --text-primary: #0B1220;
+  --text-secondary: #64748B;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+code, pre, .font-mono {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1220;
+}
+
+.light ::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E3352;
+  border-radius: 4px;
+}
+
+.light ::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3987FF;
+}
+
+/* Glassmorphism and glow effects */
+.glass-panel {
+  background: rgba(20, 36, 60, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(56, 217, 230, 0.15);
+}
+
+.light .glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 30px -5px rgba(56, 217, 230, 0.3);
+}
+
+.glow-blue {
+  box-shadow: 0 0 30px -5px rgba(57, 135, 255, 0.3);
+}
+
+.glow-violet {
+  box-shadow: 0 0 30px -5px rgba(152, 117, 255, 0.3);
+}
+
+.glow-gold {
+  box-shadow: 0 0 30px -5px rgba(244, 198, 106, 0.35);
+}
+
+/* Scientific grid background */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(56, 217, 230, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 217, 230, 0.04) 1px, transparent 1px);
+}
+
+.light .bg-grid-pattern {
+  background-image: 
+    linear-gradient(to right, rgba(57, 135, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(57, 135, 255, 0.06) 1px, transparent 1px);
+}
